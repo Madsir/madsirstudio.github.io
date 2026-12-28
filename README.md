@@ -17,4 +17,4 @@ Utterer | Add dialogue and captions to your Unity game. Includes localization fr
 Earchestra | Sound Manager & Playlist Creator: Create and store infinite audio playlists. Access and command all of them from any script in the scene by using Earchestra's Maestro Methods.<br><br>
 <br>
 <br>
-Copyright 2019 - 2026 Madsir Studio
+Copyright 2019 - 2027 Madsir Studio
